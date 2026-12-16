@@ -1,0 +1,78 @@
+/* ===== Couleurs du site (modifiables ici) ===== */
+:root { /* Variables disponibles partout */
+  --fond: #070b1f; /* Noir bleuté du fond */
+  --fond-carte: #0f1738; /* Bleu très foncé des cartes */
+  --bleu: #3da5ff; /* Bleu électrique des titres */
+  --rouge: #e0182d; /* Rouge des boutons */
+  --rouge-clair: #ff6b7a; /* Rouge clair pour le texte d'accent */
+  --blanc: #ffffff; /* Blanc du texte */
+  --gris: #c9d3f0; /* Blanc doux pour les petits textes */
+  --police-titre: "Press Start 2P", "Courier New", monospace; /* Police pixel pour les titres */
+  --police-texte: "Nunito", Arial, sans-serif; /* Police simple pour lire */
+} /* Fin des variables */
+
+* { box-sizing: border-box; } /* Les tailles incluent les bordures */
+html { scroll-behavior: smooth; scroll-padding-top: 70px; } /* Défilement doux, sous la barre fixe */
+body { margin: 0; background: var(--fond); color: var(--blanc); font-family: var(--police-texte); font-size: 1.1rem; line-height: 1.6; } /* Style général */
+
+.saut { position: absolute; left: -999px; } /* Cache le lien d'accessibilité */
+.saut:focus { left: 8px; top: 8px; background: var(--blanc); color: var(--fond); padding: 8px; z-index: 20; } /* Le montre au clavier */
+a:focus-visible, button:focus-visible { outline: 3px solid var(--blanc); outline-offset: 3px; } /* Contour visible au clavier */
+
+/* ===== Barre du haut ===== */
+.entete { position: fixed; top: 0; left: 0; right: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 10px 16px; background: var(--fond); border-bottom: 3px solid var(--bleu); } /* Barre fixe en haut */
+.logo { font-family: var(--police-titre); font-size: 1rem; color: var(--rouge-clair); text-decoration: none; } /* Logo pixel */
+.menu { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--fond); padding: 8px 16px; border-bottom: 3px solid var(--bleu); } /* Menu caché sur téléphone */
+.menu.ouvert { display: flex; } /* Menu visible quand on l'ouvre */
+.menu a { color: var(--blanc); text-decoration: none; padding: 12px 0; font-weight: 700; } /* Liens du menu */
+.menu a:hover { color: var(--bleu); } /* Lien bleu au survol */
+.burger { background: none; border: 2px solid var(--bleu); color: var(--blanc); padding: 8px 14px; font-family: var(--police-texte); font-weight: 700; cursor: pointer; } /* Bouton menu */
+
+/* ===== Accueil ===== */
+.accueil { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 90px 20px 40px; background: radial-gradient(circle at 50% 30%, #12206b 0%, var(--fond) 65%); } /* Plein écran centré */
+.manette { width: 140px; image-rendering: pixelated; margin-bottom: 20px; } /* Taille de la manette */
+h1 { font-family: var(--police-titre); font-size: 1.5rem; color: var(--bleu); margin: 0 0 20px; text-shadow: 3px 3px 0 var(--rouge); line-height: 1.4; } /* Gros titre pixel */
+.phrase { max-width: 36ch; margin: 0 0 30px; font-size: 1.2rem; } /* Phrase d'accueil, ligne courte */
+
+/* ===== Boutons ===== */
+.bouton { display: inline-block; background: var(--rouge); color: var(--blanc); border: 3px solid var(--blanc); padding: 14px 20px; font-family: var(--police-titre); font-size: 0.7rem; line-height: 1.5; text-decoration: none; cursor: pointer; } /* Bouton rouge */
+.bouton:hover { background: var(--blanc); color: var(--rouge); } /* Inversion au survol */
+.clignote { animation: clignote 1.2s steps(2) infinite; } /* Fait clignoter START */
+@keyframes clignote { 50% { opacity: 0.55; } } /* Image du clignotement */
+
+/* ===== Niveaux (sections) ===== */
+.niveau { max-width: 900px; margin: 0 auto; padding: 60px 20px 20px; } /* Section centrée */
+h2 { font-family: var(--police-titre); font-size: 0.95rem; line-height: 1.6; color: var(--bleu); margin: 0 0 24px; } /* Titres de niveau */
+h3 { font-family: var(--police-titre); font-size: 0.75rem; line-height: 1.6; color: var(--rouge-clair); margin: 0 0 10px; } /* Sous-titres */
+.carte { background: var(--fond-carte); border: 3px solid var(--bleu); box-shadow: 0 0 14px rgba(61, 165, 255, 0.45); padding: 20px; margin-bottom: 20px; max-width: 75ch; } /* Carte au bord lumineux */
+.carte p { margin: 0 0 12px; } /* Espace entre paragraphes */
+.grille { display: grid; grid-template-columns: 1fr; gap: 20px; } /* Grille d'une colonne sur téléphone */
+.grille .carte { max-width: none; margin: 0; } /* Cartes pleine largeur dans la grille */
+.etat { color: var(--gris); font-size: 0.95rem; font-weight: 700; } /* Petit texte d'état */
+.note { color: var(--gris); max-width: 60ch; } /* Texte sous le titre compétences */
+
+/* ===== Barres d'XP ===== */
+.xp { list-style: none; padding: 0; margin: 0 0 24px; max-width: 75ch; } /* Liste sans puces */
+.xp li { margin-bottom: 18px; } /* Espace entre barres */
+.nom { font-weight: 700; display: block; } /* Nom de la compétence */
+.niv { color: var(--gris); font-size: 0.95rem; } /* Niveau en mots */
+.barre { height: 18px; margin-top: 6px; background: var(--fond-carte); border: 3px solid var(--blanc); } /* Cadre de la barre */
+.rempli { height: 100%; width: 0; background: var(--rouge); transition: width 1.2s steps(12); } /* Partie remplie, animée */
+
+/* ===== Contact et bas de page ===== */
+.mail { color: var(--gris); word-break: break-all; margin-top: 14px; } /* Adresse e-mail lisible */
+.pied { text-align: center; padding: 40px 20px; color: var(--gris); } /* Bas de page */
+
+/* ===== Grands écrans ===== */
+@media (min-width: 800px) { /* À partir d'un écran d'ordinateur */
+  .burger { display: none; } /* Plus besoin du bouton menu */
+  .menu { display: flex; flex-direction: row; position: static; gap: 24px; border: 0; padding: 0; } /* Menu en ligne */
+  h1 { font-size: 2.6rem; } /* Plus gros titre */
+  .grille { grid-template-columns: 1fr 1fr; } /* Deux colonnes */
+} /* Fin des grands écrans */
+
+@media (prefers-reduced-motion: reduce) { /* Pour ceux qui n'aiment pas les animations */
+  .clignote { animation: none; } /* Plus de clignotement */
+  .rempli { transition: none; } /* Plus d'animation des barres */
+  html { scroll-behavior: auto; } /* Défilement normal */
+} /* Fin de l'option */
