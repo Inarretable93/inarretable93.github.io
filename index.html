@@ -1,0 +1,152 @@
+<!DOCTYPE html> <!-- Dit au navigateur que c'est une page HTML5 -->
+<html lang="fr"> <!-- Début de la page, écrite en français -->
+<head> <!-- Informations invisibles sur la page -->
+  <meta charset="UTF-8"> <!-- Permet d'afficher les accents -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Adapte la page au téléphone -->
+  <meta name="description" content="Portfolio de João Barros, futur apprenti informaticien en infrastructures et exploitation."> <!-- Texte affiché dans Google -->
+  <title>João Barros – Portfolio informatique</title> <!-- Titre de l'onglet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"> <!-- Prépare la connexion aux polices -->
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Nunito:wght@400;700&display=swap" rel="stylesheet"> <!-- Charge la police pixel et la police de lecture -->
+  <link rel="stylesheet" href="style.css"> <!-- Relie le fichier de style -->
+</head> <!-- Fin des informations invisibles -->
+<body> <!-- Début de ce qu'on voit à l'écran -->
+
+  <a class="saut" href="#contenu">Aller au contenu</a> <!-- Lien caché qui aide la navigation au clavier -->
+
+  <header class="entete"> <!-- Barre du haut, toujours visible -->
+    <a class="logo" href="#accueil">JB</a> <!-- Mon logo : mes initiales -->
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button> <!-- Bouton menu pour téléphone -->
+    <nav id="menu" class="menu" aria-label="Navigation principale"> <!-- Liste des liens du menu -->
+      <a href="#pourquoi">Pourquoi</a> <!-- Lien vers la section Pourquoi -->
+      <a href="#projets">Projets</a> <!-- Lien vers la section Projets -->
+      <a href="#parcours">Parcours</a> <!-- Lien vers la section Parcours -->
+      <a href="#competences">Compétences</a> <!-- Lien vers la section Compétences -->
+      <a href="#contact">Contact</a> <!-- Lien vers la section Contact -->
+    </nav> <!-- Fin du menu -->
+  </header> <!-- Fin de la barre du haut -->
+
+  <main id="contenu"> <!-- Contenu principal de la page -->
+
+    <section id="accueil" class="accueil"> <!-- Section d'accueil -->
+      <svg class="manette" viewBox="0 0 64 40" role="img" aria-label="Dessin en pixels d'une manette de jeu bleue avec deux boutons rouges"> <!-- Dessin de manette avec sa description -->
+        <rect x="8" y="10" width="48" height="22" fill="#3da5ff"/> <!-- Corps de la manette -->
+        <rect x="4" y="16" width="8" height="18" fill="#3da5ff"/> <!-- Poignée gauche -->
+        <rect x="52" y="16" width="8" height="18" fill="#3da5ff"/> <!-- Poignée droite -->
+        <rect x="16" y="18" width="12" height="4" fill="#ffffff"/> <!-- Croix directionnelle, barre horizontale -->
+        <rect x="20" y="14" width="4" height="12" fill="#ffffff"/> <!-- Croix directionnelle, barre verticale -->
+        <rect x="38" y="18" width="5" height="5" fill="#e0182d"/> <!-- Bouton rouge 1 -->
+        <rect x="46" y="14" width="5" height="5" fill="#e0182d"/> <!-- Bouton rouge 2 -->
+      </svg> <!-- Fin du dessin -->
+      <h1>João Barros</h1> <!-- Mon nom -->
+      <p class="phrase">Je m'appelle João Barros, je suis l'informaticien de mes amis et je cherche un apprentissage d'informaticien en infrastructures et exploitation.</p> <!-- Ma phrase de présentation -->
+      <button class="bouton clignote" id="start" type="button">Appuie sur START</button> <!-- Bouton qui descend vers la suite -->
+    </section> <!-- Fin de l'accueil -->
+
+    <section id="pourquoi" class="niveau"> <!-- Section Pourquoi -->
+      <h2>Niveau 1 : pourquoi ce métier</h2> <!-- Titre du niveau -->
+      <div class="carte"> <!-- Carte lumineuse -->
+        <p>Depuis tout petit, je répare et je configure des ordinateurs avec mon père. Peu à peu, c'est devenu mon métier de rêve. Aujourd'hui, mes amis m'appellent quand ils ont un souci : PC, configuration, manettes à réparer.</p> <!-- Mon histoire -->
+        <p>Un ami m'a demandé de lui monter un nouveau PC sur mesure, selon son budget. Il était content, et en échange il m'a donné son ancien PC. Il ne marchait plus à cause d'une alimentation bas de gamme qui avait « brické » la carte mère. J'ai réussi à la relancer tout seul avec un simple clear CMOS, et je l'utilise maintenant.</p> <!-- Mon souvenir marquant -->
+        <p>Pendant mon stage chez Practeo SA, je voulais déjà faire ce métier à 100 %. Ce que j'aimerais apprendre : les réseaux, Linux, la gestion des serveurs et la cybersécurité. Mon but est d'obtenir mon CFC, de faire une maturité, puis peut-être une HES.</p> <!-- Mes objectifs -->
+      </div> <!-- Fin de la carte -->
+    </section> <!-- Fin de la section Pourquoi -->
+
+    <section id="projets" class="niveau"> <!-- Section Projets -->
+      <h2>Niveau 2 : mes projets</h2> <!-- Titre du niveau -->
+      <div class="grille"> <!-- Grille de cartes -->
+        <article class="carte"> <!-- Projet 1 -->
+          <h3>Escape Game sur Scratch</h3> <!-- Nom du projet -->
+          <p>Je code un escape game qui se joue dans le bâtiment du SeMo Chablais. Je l'ai fait avec Scratch parce que nous n'avons pas le droit d'installer de logiciels. J'ai dû faire avec ce que j'avais.</p> <!-- Description -->
+          <p class="etat">En cours</p> <!-- État du projet -->
+        </article> <!-- Fin projet 1 -->
+        <article class="carte"> <!-- Projet 2 -->
+          <h3>Linux : Kali et Ubuntu</h3> <!-- Nom du projet -->
+          <p>J'ai installé Kali Linux dans une machine virtuelle. J'ai aussi installé Ubuntu en dual boot à côté de Windows, du premier coup et sans tuto. J'y ai appris les commandes de base : ls, cd, cat, nano, mkdir, rmdir.</p> <!-- Description -->
+          <p class="etat">Terminé, je continue d'apprendre</p> <!-- État du projet -->
+        </article> <!-- Fin projet 2 -->
+        <article class="carte"> <!-- Projet 3 -->
+          <h3>Exercices de hacking encadrés par l'EPFL</h3> <!-- Nom du projet -->
+          <p>J'ai fait quelques exercices pour débuter en sécurité informatique. C'est un premier pas vers la cybersécurité, qui m'intéresse beaucoup.</p> <!-- Description -->
+          <p class="etat">Premiers pas</p> <!-- État du projet -->
+        </article> <!-- Fin projet 3 -->
+        <article class="carte"> <!-- Projet 4 -->
+          <h3>Dépannage et montage de PC</h3> <!-- Nom du projet -->
+          <p>Je monte des PC sur mesure, je répare des ordinateurs et des manettes pour mes amis. C'est mon terrain d'entraînement depuis toujours.</p> <!-- Description -->
+          <p class="etat">Toujours en cours</p> <!-- État du projet -->
+        </article> <!-- Fin projet 4 -->
+      </div> <!-- Fin de la grille -->
+    </section> <!-- Fin de la section Projets -->
+
+    <section id="parcours" class="niveau"> <!-- Section Stages et parcours -->
+      <h2>Niveau 3 : stages et parcours</h2> <!-- Titre du niveau -->
+      <div class="carte"> <!-- Carte principale -->
+        <h3>Informaticien, Practeo SA (2024)</h3> <!-- Stage informatique -->
+        <p>J'ai configuré un poste Windows 11 avec une clé Rufus. Pour qu'elle démarre, j'ai dû modifier des paramètres du BIOS. Je l'ai fait seul, sans tuto et sans aide, avec mes connaissances.</p> <!-- Ce que j'ai fait -->
+      </div> <!-- Fin carte Practeo -->
+      <div class="carte"> <!-- Carte autres stages -->
+        <h3>Autres stages</h3> <!-- Titre de la carte -->
+        <p>J'ai aussi fait un stage d'électricien chez Grau, et des stages en gestion du commerce de détail chez Aldi, Lidl, Migros et Coop.</p> <!-- Liste des stages -->
+        <p>J'y ai beaucoup apprécié le contact avec la clientèle et le travail en équipe. Dans un métier d'infrastructures, on aide souvent des gens qui ne sont pas techniciens : je sais les écouter.</p> <!-- Ce que j'ai appris -->
+      </div> <!-- Fin carte autres stages -->
+      <div class="carte"> <!-- Carte école -->
+        <h3>École : SeMo Chablais</h3> <!-- Mon école actuelle -->
+        <p>Je suis actuellement au SeMo Chablais, et je cherche mon apprentissage.</p> <!-- Situation actuelle -->
+      </div> <!-- Fin carte école -->
+    </section> <!-- Fin de la section Parcours -->
+
+    <section id="competences" class="niveau"> <!-- Section Compétences -->
+      <h2>Niveau 4 : mes compétences</h2> <!-- Titre du niveau -->
+      <p class="note">Les barres montrent où j'en suis, honnêtement. Je débute, mais j'apprends vite.</p> <!-- Phrase d'honnêteté -->
+      <ul class="xp"> <!-- Liste des barres d'XP -->
+        <li> <!-- Compétence 1 -->
+          <span class="nom">Montage, démontage et maintenance de PC</span> <!-- Nom -->
+          <span class="niv">Très bien</span> <!-- Niveau en mots -->
+          <div class="barre" role="img" aria-label="Niveau très bien, environ 90 pour cent"><div class="rempli" data-niveau="90"></div></div> <!-- Barre à 90 % -->
+        </li> <!-- Fin compétence 1 -->
+        <li> <!-- Compétence 2 -->
+          <span class="nom">Environnement Windows</span> <!-- Nom -->
+          <span class="niv">Très bien</span> <!-- Niveau en mots -->
+          <div class="barre" role="img" aria-label="Niveau très bien, environ 85 pour cent"><div class="rempli" data-niveau="85"></div></div> <!-- Barre à 85 % -->
+        </li> <!-- Fin compétence 2 -->
+        <li> <!-- Compétence 3 -->
+          <span class="nom">Linux (installation, commandes de base)</span> <!-- Nom -->
+          <span class="niv">Débutant</span> <!-- Niveau en mots -->
+          <div class="barre" role="img" aria-label="Niveau débutant, environ 35 pour cent"><div class="rempli" data-niveau="35"></div></div> <!-- Barre à 35 % -->
+        </li> <!-- Fin compétence 3 -->
+        <li> <!-- Compétence 4 -->
+          <span class="nom">Cybersécurité</span> <!-- Nom -->
+          <span class="niv">Je découvre</span> <!-- Niveau en mots -->
+          <div class="barre" role="img" aria-label="Niveau découverte, environ 20 pour cent"><div class="rempli" data-niveau="20"></div></div> <!-- Barre à 20 % -->
+        </li> <!-- Fin compétence 4 -->
+        <li> <!-- Compétence 5 -->
+          <span class="nom">Réseaux et serveurs</span> <!-- Nom -->
+          <span class="niv">Je veux apprendre</span> <!-- Niveau en mots -->
+          <div class="barre" role="img" aria-label="Niveau début, environ 10 pour cent"><div class="rempli" data-niveau="10"></div></div> <!-- Barre à 10 % -->
+        </li> <!-- Fin compétence 5 -->
+      </ul> <!-- Fin des barres -->
+      <div class="carte"> <!-- Carte langues et qualités -->
+        <h3>Langues</h3> <!-- Titre -->
+        <p>Français, portugais (du Portugal et du Brésil) et anglais.</p> <!-- Mes langues -->
+        <h3>Ce que j'aime à côté</h3> <!-- Titre -->
+        <p>Les jeux vidéo, la guitare électrique et le sport.</p> <!-- Mes passions -->
+      </div> <!-- Fin carte langues -->
+    </section> <!-- Fin de la section Compétences -->
+
+    <section id="contact" class="niveau"> <!-- Section Contact -->
+      <h2>Niveau final : parlons-en</h2> <!-- Titre du niveau -->
+      <div class="carte"> <!-- Carte contact -->
+        <p>Je donne toute ma motivation et mes capacités pour réussir ce métier qui me tient à cœur. Si vous cherchez un apprenti curieux et autonome, j'aimerais beaucoup vous rencontrer.</p> <!-- Message final -->
+        <a class="bouton" href="mailto:joaobrt172@gmail.com">Écrire à João</a> <!-- Bouton pour envoyer un e-mail -->
+        <p class="mail">joaobrt172@gmail.com</p> <!-- Mon adresse affichée -->
+      </div> <!-- Fin carte contact -->
+    </section> <!-- Fin de la section Contact -->
+
+  </main> <!-- Fin du contenu principal -->
+
+  <footer class="pied"> <!-- Bas de page -->
+    <p>© <span id="annee">2026</span> João Barros</p> <!-- Copyright avec l'année automatique -->
+  </footer> <!-- Fin du bas de page -->
+
+  <script src="script.js"></script> <!-- Relie le fichier JavaScript -->
+</body> <!-- Fin de ce qu'on voit -->
+</html> <!-- Fin de la page -->
